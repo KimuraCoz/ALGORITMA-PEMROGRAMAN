@@ -24,8 +24,7 @@ int main() {
                 if (pembayaran == "Tunai") { jumlahtunai++;} 
                 else { jumlahnontunai++;}
                 if (totalbelanja > terbesar) { terbesar = totalbelanja;}
-                transaksi = transaksi + 1; }
-        }
+                transaksi = transaksi + 1; } }
         cout << fixed << setprecision(2);
         cout << "Hari ke-" << hari << endl;
         cout << "jumlah transaksi: " << jumlahharian << endl;
