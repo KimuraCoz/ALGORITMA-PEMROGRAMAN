@@ -3,5 +3,5 @@
 *.ilk
 *.pdb
 *.obj
-.gitigore
+.gitignore
 .vscode
